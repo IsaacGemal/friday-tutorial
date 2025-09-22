@@ -117,5 +117,13 @@
     "githubUsername": "HeadstartAI",
     "id": "star-icon",
     "message": "First one to sign the guestbook! I created this star icon to light up your day. Hope you like it!"
+  },
+  {
+    "componentName": "RocketIcon",
+    "contributor": "Isaac Gemal",
+    "date": "2025-01-22T12:19:28.000Z",
+    "githubUsername": "IsaacGemal",
+    "id": "rocket-icon",
+    "message": "To new adventures!"
   }
 ]
